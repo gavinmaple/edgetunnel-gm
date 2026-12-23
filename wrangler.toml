@@ -3,9 +3,6 @@ main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
-"kv_namespaces": [
-    {
-      "binding": "KV",
-      "id": "afca471f78614aeeb468abd03f9c4b79"
-    }
-  ],
+[[kv_namespaces]]
+binding = "kv"
+id = "afca471f78614aeeb468abd03f9c4b79"
