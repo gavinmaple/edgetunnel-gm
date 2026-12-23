@@ -6,6 +6,3 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"
 id = "afca471f78614aeeb468abd03f9c4b79"
-
-[vars]
-ADMIN = "12345678"
